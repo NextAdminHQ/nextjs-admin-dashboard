@@ -19,6 +19,7 @@
         "@fullcalendar/react": "^6.1.20",
         "@fullcalendar/timegrid": "^6.1.20",
         "@internationalized/date": "^3.12.2",
+        "@tailgrids/cli": "/Users/tusar/Desktop/projects/tailgrids/tailgrids/packages/cli/tailgrids-cli-1.4.3.tgz",
         "@tailgrids/icons": "^2.0.0",
         "@tanstack/react-query": "^5.101.2",
         "@tanstack/react-table": "^8.21.3",
